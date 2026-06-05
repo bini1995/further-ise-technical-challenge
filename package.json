@@ -1,0 +1,18 @@
+{
+  "name": "further-ise-task1-lead-form",
+  "version": "1.0.0",
+  "description": "Very Simple lead capture form for the Further ISE Technical Challenge",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "multer": "^1.4.5-lts.1"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

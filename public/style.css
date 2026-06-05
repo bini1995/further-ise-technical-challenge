@@ -1,0 +1,73 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f5f5;
+  margin: 0;
+  padding: 40px 16px;
+}
+
+.card {
+  max-width: 480px;
+  margin: 0 auto;
+  background: white;
+  padding: 28px;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+}
+
+h1 {
+  margin-top: 0;
+}
+
+.intro {
+  color: #555;
+}
+
+label {
+  display: block;
+  margin: 16px 0;
+  font-weight: 600;
+}
+
+input {
+  box-sizing: border-box;
+  width: 100%;
+  margin-top: 6px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 16px;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  background: #222;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #000;
+}
+
+.message {
+  margin-top: 18px;
+  padding: 12px;
+  border-radius: 6px;
+  display: none;
+}
+
+.message.success {
+  display: block;
+  background: #e8f7ec;
+  color: #176b2c;
+}
+
+.message.error {
+  display: block;
+  background: #fdecec;
+  color: #9f1c1c;
+}
